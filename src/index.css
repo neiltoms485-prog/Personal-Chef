@@ -1,0 +1,51 @@
+/* Base reset */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  background: #fafafa;
+  color: #111;
+}
+
+/* Links */
+a {
+  color: inherit;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  margin: 0 0 12px 0;
+}
+
+p {
+  margin: 0 0 14px 0;
+}
+
+/* Lists */
+ul,
+ol {
+  margin: 0 0 14px 18px;
+}
+
+/* Buttons (simple, neutral) */
+button {
+  font: inherit;
+  border-radius: 8px;
+}
+
+/* Nice readable selection */
+::selection {
+  background: #e5e5e5;
+}
